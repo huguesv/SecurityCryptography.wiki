@@ -17,4 +17,4 @@ Welcome to the SecurityCryptography wiki!
 
 ## Upload to NuGet
 
-1. Upload `bin\Release\Woohoo.Security.Cryptography\Woohoo.Security.Cryptography.*.nupkg` to [https://www.nuget.org/packages/Woohoo.Security.Cryptography](https://www.nuget.org/packages/Woohoo.Security.Cryptography).
+1. Upload `src\Woohoo.Security.Cryptography\bin\Release\Woohoo.Security.Cryptography.*.nupkg` to [https://www.nuget.org/packages/Woohoo.Security.Cryptography](https://www.nuget.org/packages/Woohoo.Security.Cryptography).
